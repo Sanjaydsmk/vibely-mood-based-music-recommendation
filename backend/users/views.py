@@ -77,8 +77,15 @@ def register(request):
 
         try:
             user = User.objects.create_user(username=username, password=password, email=email)
-            UserProfile(username=username).save()
             user.save()
+            
+            # Try to create UserProfile, but don't fail if MongoDB is not available
+            try:
+                UserProfile(username=username).save()
+            except Exception as profile_error:
+                # Log the error but don't fail the registration
+                print(f"UserProfile creation failed (MongoDB not available): {profile_error}")
+            
             return Response({"message": "User created successfully."}, status=status.HTTP_201_CREATED)
         except Exception as e:
             return Response({"error": str(e)}, status=status.HTTP_500_INTERNAL_SERVER_ERROR)

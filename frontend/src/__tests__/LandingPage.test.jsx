@@ -37,7 +37,7 @@ describe("LandingPage (minimal)", () => {
   it("shows hero title and subtitle", () => {
     renderLanding();
     expect(
-      screen.getByRole("heading", { level: 3, name: /Welcome to Moodify/i }),
+      screen.getByRole("heading", { level: 3, name: /Welcome to Vibely/i }),
     ).toBeInTheDocument();
 
     expect(

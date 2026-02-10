@@ -116,7 +116,7 @@ const LandingPage = () => {
                 sx={styles.heroTitle}
                 {...getRevealProps(1)}
               >
-                Welcome to Moodify
+                Welcome to Vibely
               </Typography>
               <Typography
                 variant="h6"
@@ -131,7 +131,7 @@ const LandingPage = () => {
                 sx={styles.heroBody}
                 {...getRevealProps(2)}
               >
-                From calm mornings to high-energy workouts, Moodify interprets
+                From calm mornings to high-energy workouts, Vibely interprets
                 how you feel and shapes a soundtrack that adapts in real time.
                 Build emotional routines, save mood journeys, and keep your
                 sound perfectly aligned with your day.
@@ -265,7 +265,7 @@ const LandingPage = () => {
                 Designed for focus, calm, and momentum
               </Typography>
               <Typography variant="body1" sx={styles.sectionSubtitleLeft}>
-                Moodify is a universal design-first music companion. Every
+                Vibely is a universal design-first music companion. Every
                 interaction is built to be clear, inclusive, and adaptable,
                 whether you are on mobile, desktop, or listening hands-free.
               </Typography>
@@ -339,7 +339,7 @@ const LandingPage = () => {
             sx={styles.sectionTitle}
             {...getRevealProps(1)}
           >
-            Moodify at a glance
+            Vibely at a glance
           </Typography>
           <Typography
             variant="body1"
@@ -390,7 +390,7 @@ const LandingPage = () => {
                 The emotion intelligence layer
               </Typography>
               <Typography variant="body1" sx={styles.sectionSubtitleLeft}>
-                Moodify blends contextual signals, mood check-ins, and listening
+                Vibely blends contextual signals, mood check-ins, and listening
                 intent to deliver a soundscape that evolves with you. The engine
                 stays lightweight and private, while still delivering highly
                 personalized results.
@@ -424,7 +424,7 @@ const LandingPage = () => {
                     Mood Spectrum
                   </Typography>
                   <Typography variant="body2" sx={styles.statCaption}>
-                    See how Moodify interprets your emotional blend in real
+                    See how Vibely interprets your emotional blend in real
                     time.
                   </Typography>
                   <Stack spacing={2} sx={{ marginTop: "24px" }}>
@@ -465,7 +465,7 @@ const LandingPage = () => {
                 Precision you can feel
               </Typography>
               <Typography variant="body1" sx={styles.sectionSubtitleLeft}>
-                Every Moodify moment is tuned for responsiveness and clarity.
+                Every Vibely moment is tuned for responsiveness and clarity.
                 Our signal pipeline balances speed, accuracy, and user control
                 with transparent feedback you can trust.
               </Typography>
@@ -498,7 +498,7 @@ const LandingPage = () => {
                     Signal performance
                   </Typography>
                   <Typography variant="body2" sx={styles.statCaption}>
-                    Real-time health metrics across the Moodify pipeline.
+                    Real-time health metrics across the Vibely pipeline.
                   </Typography>
                   <Stack spacing={2} sx={{ marginTop: "20px" }}>
                     {signalMetrics.map((metric) => (
@@ -594,7 +594,7 @@ const LandingPage = () => {
             sx={styles.sectionTitle}
             {...getRevealProps(1)}
           >
-            Inside Moodify
+            Inside Vibely
           </Typography>
           <Typography
             variant="body1"
@@ -639,7 +639,7 @@ const LandingPage = () => {
             sx={styles.sectionTitle}
             {...getRevealProps(1)}
           >
-            How Moodify Works
+            How Vibely Works
           </Typography>
           <Typography
             variant="body1"
@@ -743,7 +743,7 @@ const LandingPage = () => {
             sx={styles.sectionSubtitle}
             {...getRevealProps(2)}
           >
-            Moodify adapts to the settings you care about most, from work and
+            Vibely adapts to the settings you care about most, from work and
             study to wellness and creative flow.
           </Typography>
           <Grid container spacing={3}>
@@ -842,7 +842,7 @@ const LandingPage = () => {
                 Seamless across devices and services
               </Typography>
               <Typography variant="body1" sx={styles.sectionSubtitleLeft}>
-                Moodify connects with the tools you already use so your
+                Vibely connects with the tools you already use so your
                 playlists and routines stay consistent across sessions.
               </Typography>
               <Stack
@@ -893,7 +893,7 @@ const LandingPage = () => {
                 Universal design, built in
               </Typography>
               <Typography variant="body1" sx={styles.sectionSubtitleLeft}>
-                We designed Moodify to be welcoming for every listener with
+                We designed Vibely to be welcoming for every listener with
                 clarity, comfort, and accessibility at the core.
               </Typography>
               <Stack spacing={2}>
@@ -925,7 +925,7 @@ const LandingPage = () => {
                     Privacy and trust
                   </Typography>
                   <Typography variant="body2" sx={styles.statCaption}>
-                    Your emotions stay yours. Moodify uses privacy-first design
+                    Your emotions stay yours. Vibely uses privacy-first design
                     and secure processing to keep your data safe.
                   </Typography>
                   <Grid container spacing={2} sx={{ marginTop: "16px" }}>
@@ -975,7 +975,7 @@ const LandingPage = () => {
             sx={styles.sectionSubtitle}
             {...getRevealProps(2)}
           >
-            From creators to wellness teams, Moodify brings emotional clarity to
+            From creators to wellness teams, Vibely brings emotional clarity to
             every playlist.
           </Typography>
           <Grid container spacing={3}>
@@ -1028,7 +1028,7 @@ const LandingPage = () => {
             sx={styles.sectionSubtitle}
             {...getRevealProps(2)}
           >
-            Everything you need to know about getting started with Moodify.
+            Everything you need to know about getting started with Vibely.
           </Typography>
           <Stack spacing={2}>
             {faqs.map((faq, index) => (
@@ -1064,7 +1064,7 @@ const LandingPage = () => {
             sx={styles.ctaSubtitle}
             {...getRevealProps(2)}
           >
-            Join Moodify and create playlists that evolve with every feeling.
+            Join Vibely and create playlists that evolve with every feeling.
             Bring focus to work, calm to your routines, and energy when you need
             it most.
           </Typography>
@@ -1396,7 +1396,7 @@ const features = [
   },
   {
     title: "Adaptive Listening Engine",
-    description: "Moodify adjusts your soundtrack as your energy shifts.",
+    description: "Vibely adjusts your soundtrack as your energy shifts.",
     icon: Tune,
   },
   {
@@ -1449,7 +1449,7 @@ const pillars = [
 const steps = [
   {
     title: "Check in",
-    description: "Tell Moodify how you feel using any input method.",
+    description: "Tell Vibely how you feel using any input method.",
     icon: CameraAlt,
   },
   {
@@ -1600,7 +1600,7 @@ const integrations = [
   },
   {
     title: "Focus Tools",
-    description: "Pair Moodify with timers and productivity stacks.",
+    description: "Pair Vibely with timers and productivity stacks.",
   },
   {
     title: "Health Platforms",
@@ -1671,7 +1671,7 @@ const testimonials = [
     author: "Ricky Nguyen",
     initials: "RN",
     role: "Creator",
-    text: "Moodify helps me dial in the exact vibe I need before recording.",
+    text: "Vibely helps me dial in the exact vibe I need before recording.",
   },
   {
     author: "Katarina Chen",
@@ -1689,13 +1689,13 @@ const testimonials = [
     author: "Richard Le",
     initials: "RL",
     role: "Student",
-    text: "Moodify makes studying feel effortless and focused.",
+    text: "Vibely makes studying feel effortless and focused.",
   },
   {
     author: "Amina Noor",
     initials: "AN",
     role: "Team Lead",
-    text: "We use Moodify during team focus blocks and it just works.",
+    text: "We use Vibely during team focus blocks and it just works.",
   },
   {
     author: "Luis Ortega",
@@ -1747,19 +1747,19 @@ const pricing = [
 
 const faqs = [
   {
-    question: "How does Moodify understand my mood?",
+    question: "How does Vibely understand my mood?",
     answer:
-      "Moodify blends your input with contextual signals to interpret your current emotional state and recommend playlists that match your intent.",
+      "Vibely blends your input with contextual signals to interpret your current emotional state and recommend playlists that match your intent.",
   },
   {
-    question: "Can I use Moodify without camera or voice input?",
+    question: "Can I use Vibely without camera or voice input?",
     answer:
       "Yes. Text-based mood check-ins are always available and work seamlessly with the recommendation engine.",
   },
   {
-    question: "Is Moodify available on mobile and desktop?",
+    question: "Is Vibely available on mobile and desktop?",
     answer:
-      "Moodify syncs across devices, so you can start a session on web and continue on mobile or desktop without losing context.",
+      "Vibely syncs across devices, so you can start a session on web and continue on mobile or desktop without losing context.",
   },
   {
     question: "Do I control what gets saved?",
@@ -1767,14 +1767,14 @@ const faqs = [
       "Absolutely. You decide which mood journeys or insights are stored, and you can remove them at any time.",
   },
   {
-    question: "Can teams use Moodify together?",
+    question: "Can teams use Vibely together?",
     answer:
       "Teams can share focus sessions, mood journeys, and curated playlists while keeping individual preferences private.",
   },
   {
-    question: "What makes Moodify different?",
+    question: "What makes Vibely different?",
     answer:
-      "Moodify is built for emotional clarity with universal design principles, making it easy, inclusive, and personalized for every listener.",
+      "Vibely is built for emotional clarity with universal design principles, making it easy, inclusive, and personalized for every listener.",
   },
 ];
 

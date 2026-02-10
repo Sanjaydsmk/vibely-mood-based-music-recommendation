@@ -26,6 +26,7 @@ import LoginIcon from "@mui/icons-material/Login";
 import LogoutIcon from "@mui/icons-material/Logout";
 import useMediaQuery from "@mui/material/useMediaQuery";
 import axios from "axios";
+import { API_ENDPOINTS } from "../config/api";
 import { DarkModeContext } from "../context/DarkModeContext";
 
 const Navbar = () => {
@@ -48,7 +49,7 @@ const Navbar = () => {
 
     try {
       const response = await axios.get(
-        "https://moodify-emotion-music-app.onrender.com/users/validate_token/",
+        API_ENDPOINTS.VALIDATE_TOKEN,
         {
           headers: {
             Authorization: `Bearer ${token}`,

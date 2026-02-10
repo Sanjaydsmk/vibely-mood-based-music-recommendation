@@ -1,10 +1,9 @@
 import axios from "axios";
-
-const API_URL = "https://moodify-emotion-music-app.onrender.com";
+import { API_ENDPOINTS } from "../config/api";
 
 export const register = async (username, password, email) => {
   try {
-    await axios.post(`${API_URL}/users/register/`, {
+    await axios.post(API_ENDPOINTS.REGISTER, {
       username,
       password,
       email,

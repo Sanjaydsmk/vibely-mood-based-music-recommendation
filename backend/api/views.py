@@ -5,12 +5,19 @@ from rest_framework.decorators import api_view, permission_classes
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 from django.contrib.auth.models import User
-from .models import UserProfile
-from .serializers import UserSerializer, UserProfileSerializer
-from ai_ml.src.models.text_emotion import infer_text_emotion
-from ai_ml.src.models.speech_emotion import infer_speech_emotion
-from ai_ml.src.models.facial_emotion import infer_facial_emotion
-from ai_ml.src.recommendation.music_recommendation import get_music_recommendation
+# from .models import UserProfile  # Commented out to avoid MongoDB issues
+# from .serializers import UserSerializer, UserProfileSerializer
+# Import ML models with fallback
+try:
+    from ai_ml.src.models.text_emotion import infer_text_emotion
+    from ai_ml.src.models.speech_emotion import infer_speech_emotion
+    from ai_ml.src.models.facial_emotion import infer_facial_emotion
+    from ai_ml.src.recommendation.music_recommendation import get_music_recommendation
+    ML_MODELS_AVAILABLE = True
+except ImportError as e:
+    print(f"ML models not available: {e}")
+    from .simple_emotion import simple_text_emotion, simple_music_recommendation
+    ML_MODELS_AVAILABLE = False
 
 import os
 import tempfile
@@ -53,10 +60,21 @@ def text_emotion(request):
     if not text:
         return Response({"error": "No text provided"}, status=status.HTTP_400_BAD_REQUEST)
 
-    emotion = infer_text_emotion(text)
-    recommendations = get_music_recommendation(emotion)
-
-    return Response({"emotion": emotion, "recommendations": recommendations})
+    try:
+        if ML_MODELS_AVAILABLE:
+            emotion = infer_text_emotion(text)
+            recommendations = get_music_recommendation(emotion)
+        else:
+            emotion = simple_text_emotion(text)
+            recommendations = simple_music_recommendation(emotion)
+        
+        return Response({"emotion": emotion, "recommendations": recommendations})
+    except Exception as e:
+        # Fallback to simple emotion detection if ML models fail
+        print(f"ML models failed, using fallback: {e}")
+        emotion = simple_text_emotion(text)
+        recommendations = simple_music_recommendation(emotion)
+        return Response({"emotion": emotion, "recommendations": recommendations})
 
 
 @swagger_auto_schema(

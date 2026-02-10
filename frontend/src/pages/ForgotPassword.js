@@ -11,6 +11,7 @@ import {
 import { Visibility, VisibilityOff } from "@mui/icons-material";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
+import { API_ENDPOINTS } from "../config/api";
 import { DarkModeContext } from "../context/DarkModeContext";
 
 const ForgotPassword = () => {
@@ -35,7 +36,7 @@ const ForgotPassword = () => {
     setLoading(true);
     try {
       const response = await axios.post(
-        "https://moodify-emotion-music-app.onrender.com/users/verify-username-email/",
+        API_ENDPOINTS.VERIFY_USERNAME_EMAIL,
         { username, email },
       );
       if (response.status === 200) {
@@ -62,7 +63,7 @@ const ForgotPassword = () => {
     setLoading(true);
     try {
       const response = await axios.post(
-        "https://moodify-emotion-music-app.onrender.com/users/reset-password/",
+        API_ENDPOINTS.RESET_PASSWORD,
         { username, new_password: newPassword },
       );
       if (response.status === 200) {

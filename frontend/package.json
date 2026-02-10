@@ -1,9 +1,9 @@
 {
-  "name": "moodify-app-frontend",
-  "displayName": "Moodify App Frontend",
-  "author": "Son Nguyen",
+  "name": "vibely-app-frontend",
+  "displayName": "Vibely App Frontend",
+  "author": "Sanjay Kumar",
   "license": "MIT",
-  "description": "Frontend for Moodify Emotion-Based Music Recommendation App",
+  "description": "Frontend for Vibely Emotion-Based Music Recommendation App",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/hoangsonww/Moodify-Emotion-Music-App.git",

@@ -98,7 +98,7 @@ const Footer = () => {
       {/* Icon Links */}
       <Box sx={styles.iconContainer}>
         <Link
-          href="https://github.com/hoangsonww/Moodify-Emotion-Music-App"
+          href="http://github.com/Sanjaydsmk"
           target="_blank"
           rel="noopener noreferrer"
           sx={styles.iconLink}
@@ -106,29 +106,21 @@ const Footer = () => {
           <GitHub sx={styles.icon} />
         </Link>
         <Link
-          href="https://www.linkedin.com/in/hoangsonw"
+          href="https://www.linkedin.com/in/sanjay-dasari-75336a2a2"
           target="_blank"
           rel="noopener noreferrer"
           sx={styles.iconLink}
         >
           <LinkedIn sx={styles.icon} />
         </Link>
-        <Link href="mailto:hoangson091104@gmail.com" sx={styles.iconLink}>
+        <Link href="mailto:sanjaymanikantakumar2005@gmail.com" sx={styles.iconLink}>
           <Mail sx={styles.icon} />
-        </Link>
-        <Link
-          href="https://sonnguyenhoang.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          sx={styles.iconLink}
-        >
-          <Language sx={styles.icon} />
         </Link>
       </Box>
 
       {/* Copyright Text */}
       <Typography variant="body2" sx={styles.copyright}>
-        &copy; {new Date().getFullYear()} Moodify. All rights reserved.
+        &copy; {new Date().getFullYear()} Vibely. All rights reserved.
       </Typography>
     </Box>
   );
